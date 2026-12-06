@@ -1,17 +1,15 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-06T01:53:34.093Z",
+  "checkedAt": "2026-12-06T10:17:20.050Z",
   "today": "2026-12-06",
-  "lastSuccessAt": "2026-12-06T01:53:34.093Z",
+  "lastSuccessAt": "2026-12-06T10:17:20.050Z",
   "officialQuotedAt": "2026-12-05 09:42:00",
   "intervalMinutes": 30,
   "sources": [
     {
       "name": "金价网历史表",
       "url": "https://www.jinjia.com.cn/lukfook/history.html",
-      "ok": true,
-      "latestDate": "2026-12-05",
-      "records": 100
+      "ok": false
     },
     {
       "name": "新浪财经内地金条",
@@ -28,7 +26,9 @@
       "records": 1
     }
   ],
-  "errors": [],
+  "errors": [
+    "金价网历史表：fetch failed"
+  ],
   "latestDate": "2026-12-05",
   "recordCount": 208,
   "state": "awaiting_quote",
