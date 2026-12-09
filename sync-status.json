@@ -1,37 +1,37 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-08T22:21:27.778Z",
+  "checkedAt": "2026-12-09T07:08:15.140Z",
   "today": "2026-12-09",
-  "lastSuccessAt": "2026-12-08T22:21:27.778Z",
-  "officialQuotedAt": "2026-12-08 15:39:00",
+  "lastSuccessAt": "2026-12-09T07:08:15.140Z",
+  "officialQuotedAt": "2026-12-09 14:20:00",
   "intervalMinutes": 30,
   "sources": [
     {
       "name": "金价网历史表",
       "url": "https://www.jinjia.com.cn/lukfook/history.html",
       "ok": true,
-      "latestDate": "2026-12-08",
+      "latestDate": "2026-12-09",
       "records": 100
     },
     {
       "name": "新浪财经内地金条",
       "url": "https://vip.stock.finance.sina.com.cn/q/view/vGold_Matter_History.php?pp=0&pz=15",
       "ok": true,
-      "latestDate": "2026-12-08",
-      "records": 17
+      "latestDate": "2026-12-09",
+      "records": 16
     },
     {
       "name": "六福官方商城",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
       "ok": true,
-      "latestDate": "2026-12-08",
+      "latestDate": "2026-12-09",
       "records": 1
     }
   ],
   "errors": [],
-  "latestDate": "2026-12-08",
-  "recordCount": 210,
-  "state": "awaiting_quote",
+  "latestDate": "2026-12-09",
+  "recordCount": 211,
+  "state": "ok",
   "missingDates": [
     "2026-09-13",
     "2026-09-27",
@@ -42,7 +42,6 @@
     "2026-11-15",
     "2026-11-22",
     "2026-11-29",
-    "2026-12-06",
-    "2026-12-09"
+    "2026-12-06"
   ]
 }
