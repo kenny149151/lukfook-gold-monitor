@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-15T05:13:27.795Z",
-  "today": "2026-12-15",
-  "lastSuccessAt": "2026-12-15T05:13:27.795Z",
-  "officialQuotedAt": "2026-12-15 13:11:00",
+  "checkedAt": "2026-12-16T01:08:23.000Z",
+  "today": "2026-12-16",
+  "lastSuccessAt": "2026-12-16T01:08:23.000Z",
+  "officialQuotedAt": "2026-12-15 15:40:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -31,7 +31,7 @@
   "errors": [],
   "latestDate": "2026-12-15",
   "recordCount": 216,
-  "state": "ok",
+  "state": "awaiting_quote",
   "missingDates": [
     "2026-09-13",
     "2026-09-27",
@@ -43,6 +43,7 @@
     "2026-11-22",
     "2026-11-29",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
   ]
 }
