@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-17T01:55:06.906Z",
+  "checkedAt": "2026-12-17T08:22:13.912Z",
   "today": "2026-12-17",
-  "lastSuccessAt": "2026-12-17T01:55:06.906Z",
-  "officialQuotedAt": "2026-12-17 09:49:00",
+  "lastSuccessAt": "2026-12-17T08:22:13.912Z",
+  "officialQuotedAt": "2026-12-17 14:48:00",
   "intervalMinutes": 30,
   "sources": [
     {
       "name": "金价网历史表",
       "url": "https://www.jinjia.com.cn/lukfook/history.html",
       "ok": true,
-      "latestDate": "2026-12-16",
+      "latestDate": "2026-12-17",
       "records": 100
     },
     {
       "name": "新浪财经内地金条",
       "url": "https://vip.stock.finance.sina.com.cn/q/view/vGold_Matter_History.php?pp=0&pz=15",
       "ok": true,
-      "latestDate": "2026-12-16",
-      "records": 17
+      "latestDate": "2026-12-17",
+      "records": 16
     },
     {
       "name": "六福官方商城",
