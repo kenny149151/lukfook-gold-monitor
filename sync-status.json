@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-18T02:43:47.583Z",
+  "checkedAt": "2026-12-18T08:48:48.041Z",
   "today": "2026-12-18",
-  "lastSuccessAt": "2026-12-18T02:43:47.583Z",
-  "officialQuotedAt": "2026-12-18 10:16:00",
+  "lastSuccessAt": "2026-12-18T08:48:48.041Z",
+  "officialQuotedAt": "2026-12-18 15:31:00",
   "intervalMinutes": 30,
   "sources": [
     {
@@ -17,8 +17,8 @@
       "name": "新浪财经内地金条",
       "url": "https://vip.stock.finance.sina.com.cn/q/view/vGold_Matter_History.php?pp=0&pz=15",
       "ok": true,
-      "latestDate": "2026-12-17",
-      "records": 17
+      "latestDate": "2026-12-18",
+      "records": 16
     },
     {
       "name": "六福官方商城",
