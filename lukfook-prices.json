@@ -4839,5 +4839,42 @@
     "note": "公开历史报价；铂金列与PT950口径核对，不作为足铂999",
     "tianfu": 983,
     "platinum": 534
+  },
+  {
+    "date": "2026-12-19",
+    "fieldSources": {
+      "gold": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2026-12-19 09:48:00"
+      },
+      "tianfu": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2026-12-19 09:48:00"
+      },
+      "platinum": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2026-12-19 09:48:00"
+      },
+      "pt950": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2026-12-19 09:48:00"
+      }
+    },
+    "gold": 1109,
+    "tianfu": 978,
+    "platinum": 532,
+    "pt950": 511,
+    "source": "六福官方商城",
+    "sourceUrl": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+    "quotedAt": "2026-12-19 09:48:00",
+    "note": "按来源实际日期记录；同日保留较晚报价"
   }
 ]
