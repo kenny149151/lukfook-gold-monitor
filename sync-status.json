@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-30T03:44:01.438Z",
+  "checkedAt": "2026-12-30T11:16:02.482Z",
   "today": "2026-12-30",
-  "lastSuccessAt": "2026-12-30T03:44:01.438Z",
-  "officialQuotedAt": "2026-12-30 11:41:00",
+  "lastSuccessAt": "2026-12-30T11:16:02.482Z",
+  "officialQuotedAt": "2026-12-30 15:30:00",
   "intervalMinutes": 30,
   "sources": [
     {
