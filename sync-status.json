@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-31T06:10:54.789Z",
+  "checkedAt": "2026-12-31T14:25:34.203Z",
   "today": "2026-12-31",
-  "lastSuccessAt": "2026-12-31T06:10:54.789Z",
+  "lastSuccessAt": "2026-12-31T14:25:34.203Z",
   "officialQuotedAt": "2026-12-31 13:53:00",
   "intervalMinutes": 30,
   "sources": [
@@ -23,15 +23,15 @@
     {
       "name": "六福官方商城",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
-      "ok": true,
-      "latestDate": "2026-12-31",
-      "records": 1
+      "ok": false
     }
   ],
-  "errors": [],
+  "errors": [
+    "六福官方商城：官方页面缺少完整品类或有效报价时间，保留上次数据"
+  ],
   "latestDate": "2026-12-31",
   "recordCount": 230,
-  "state": "ok",
+  "state": "partial",
   "missingDates": [
     "2026-09-13",
     "2026-09-27",
