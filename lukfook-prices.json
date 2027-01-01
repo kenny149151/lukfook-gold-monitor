@@ -5246,5 +5246,42 @@
     "note": "内地金条报价；官方添富金优先",
     "tianfu": 933,
     "platinum": 549
+  },
+  {
+    "date": "2027-01-01",
+    "fieldSources": {
+      "gold": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2027-01-01 11:14:00"
+      },
+      "pt950": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2027-01-01 11:14:00"
+      },
+      "tianfu": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2027-01-01 11:14:00"
+      },
+      "platinum": {
+        "name": "六福官方商城",
+        "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+        "rank": 100,
+        "quotedAt": "2027-01-01 11:14:00"
+      }
+    },
+    "gold": 1073,
+    "pt950": 556,
+    "source": "六福官方商城",
+    "sourceUrl": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/G39G0021DS",
+    "quotedAt": "2027-01-01 11:14:00",
+    "note": "内地金条报价；官方添富金优先",
+    "tianfu": 947,
+    "platinum": 579
   }
 ]
