@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2027-01-01T09:42:16.404Z",
-  "today": "2027-01-01",
-  "lastSuccessAt": "2027-01-01T09:42:16.404Z",
+  "checkedAt": "2027-01-01T17:43:19.468Z",
+  "today": "2027-01-02",
+  "lastSuccessAt": "2027-01-01T17:43:19.468Z",
   "officialQuotedAt": "2027-01-01 11:14:00",
   "intervalMinutes": 30,
   "sources": [
@@ -18,7 +18,7 @@
       "url": "https://vip.stock.finance.sina.com.cn/q/view/vGold_Matter_History.php?pp=0&pz=15",
       "ok": true,
       "latestDate": "2027-01-01",
-      "records": 17
+      "records": 16
     },
     {
       "name": "六福官方商城",
@@ -31,7 +31,7 @@
   "errors": [],
   "latestDate": "2027-01-01",
   "recordCount": 231,
-  "state": "ok",
+  "state": "awaiting_quote",
   "missingDates": [
     "2026-09-13",
     "2026-09-27",
@@ -45,6 +45,7 @@
     "2026-12-06",
     "2026-12-13",
     "2026-12-20",
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-02"
   ]
 }
